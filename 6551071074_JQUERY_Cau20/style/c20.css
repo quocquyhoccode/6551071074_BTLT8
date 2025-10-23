@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: white;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.slideshow-container {
+    width: 80%;
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 0 10px gray;
+    background-color: white;
+}
+
+.slide-wrapper {
+    display: flex;
+    gap: 10px;
+    transition: transform 0.6s ease-in-out;
+    padding: 10px;
+}
+
+.slide-wrapper img {
+    width: calc((100% - 40px) / 5);
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 45%;
+    background-color: rgba(255, 255, 255, 0.8);
+    border: none;
+    font-size: 28px;
+    padding: 8px 14px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.3s;
+    color: black;
+}
+
+.prev:hover, .next:hover {
+    background-color: white;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
